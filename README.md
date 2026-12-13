@@ -1,11 +1,9 @@
-### Hi, I'm Renzo 👋
-MLOps Engineer based in Lima, Peru. I own the full lifecycle of ML models in production.
+<div align="center">
 
-**What I do**
-- AWS SageMaker pipelines: processing → features → training → batch inference
-- Model monitoring and continuous retraining
-- Apache Iceberg lakehouse and Spark job optimization
+<img src="./terminal.svg" width="100%" />
 
-**Stack:** Python · PySpark · SQL · MLflow · LightGBM · SageMaker · Iceberg · AWS
+<br/>
 
-📫 [LinkedIn](https://linkedin.com/in/YOUR-USERNAME)
+[LinkedIn](https://www.linkedin.com/in/renzoperezlozano23/)
+
+</div>
